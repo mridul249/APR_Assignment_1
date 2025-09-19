@@ -51,14 +51,12 @@ You can also upload and run it directly on [Google Colab](https://colab.research
 
 ### Visualizations
 
-*( plot)*
 ![LDA Scatter](https://github.com/mridul249/APR_Assignment_1/blob/main/image.png)
 
 ####  Explained Variance Ratio
 
 Shows how much variance each discriminant captures.
 
-*(plot)*
 ![LDA Variance](https://github.com/mridul249/APR_Assignment_1/blob/main/variance-barplot.png)
 
 
@@ -71,8 +69,3 @@ Shows how much variance each discriminant captures.
   * On the Iris dataset, which has three species (*k* = 3), LDA effectively transforms the 4-dimensional features into a 2-dimensional space, achieving **perfect separation**.
 
 -----
-
-## References
-
-  * [Scikit-learn: Linear Discriminant Analysis](https://scikit-learn.org/stable/modules/lda_qda.html)
-  * [HuggingFace Iris Dataset](https://huggingface.co/datasets/scikit-learn/iris)
